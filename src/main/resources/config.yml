@@ -1,0 +1,30 @@
+settings:
+  code-length: 6
+  code-expiration-seconds: 120
+  max-attempts: 5
+  kick-on-expiration: true
+  kick-on-wrong-code-limit: true
+  protected-groups:
+    - owner
+    - admin
+  protect-op: true
+  protect-wildcard: true
+
+messages:
+  locked: '&cСначала пройдите проверку в Discord: &e/dpass <код>'
+  code-sent: '&aКод отправлен в закрытый Discord-канал. Введите &e/dpass <код>'
+  wrong-code: '&cНеверный код. Осталось попыток: &e%remaining%'
+  success: '&aDiscord-проверка пройдена. Доступ восстановлен.'
+  expired: '&cВремя авторизации истекло.'
+  not-pending: '&cУ вас нет ожидающей Discord-проверки.'
+  usage: '&eИспользование: /dpass <код>'
+
+discord:
+  # Лучше задать переменные окружения RWDISCORDPASS_BOT_TOKEN и RWDISCORDPASS_CHANNEL_ID.
+  bot-token: 'MTU4NjI5NzYwMDMwOTYwMDM1OA.GNlkr8.4iwd1WvTfvtlngrgEoETdxEq30aEfDhv1vy6zA'
+  channel-id: '1586300652949078048'
+  message-template: "🚨 **RwDiscordPass — вход администратора**\n**Игрок:** `%player%`\n**UUID:** `%uuid%`\n**IP:** `%ip%`\n**Сервер:** `%server%`\n**Код:** ||`%code%`||\nКод действует 120 секунд. Если вход не ваш — сообщите владельцу сервера."
+
+security:
+  # Не публикуйте IP/коды в общедоступных каналах.
+  require-discord-channel: true
