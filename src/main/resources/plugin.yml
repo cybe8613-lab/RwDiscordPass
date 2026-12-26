@@ -1,0 +1,15 @@
+name: RwDiscordPass
+version: 1.0.0
+main: me.rw.discordpass.RwDiscordPass
+api-version: '1.21'
+author: AngelGrief
+softdepend: [LuckPerms]
+commands:
+  dpass:
+    description: Complete administrator Discord verification
+    usage: /dpass <code>
+    permission: rwdiscordpass.verify
+permissions:
+  rwdiscordpass.verify:
+    default: true
+    
